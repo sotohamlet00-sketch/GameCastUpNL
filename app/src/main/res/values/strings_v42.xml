@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Perfil de botones del Modo HID -->
+    <string name="hid_btn_profile">Perfil de botones</string>
+    <string name="hid_btn_layouts">Disposición</string>
+    <string name="prof_title">Perfil de botones: %1$s</string>
+    <string name="prof_auto">Automático (según tu equipo)</string>
+    <string name="prof_auto_now">Automático → %1$s</string>
+    <string name="prof_xbox">Xbox (Bluetooth)</string>
+    <string name="prof_generic">PC genérico (DirectInput / SDL)</string>
+    <string name="prof_ps">PlayStation</string>
+    <string name="prof_custom">Calibrado con tu PC</string>
+    <string name="prof_wizard">Asistente de calibración…</string>
+    <string name="prof_manual">Manual: elegir la señal de cada botón</string>
+
+    <!-- Asistente de calibración -->
+    <string name="wiz_intro_title">Calibrar con tu PC</string>
+    <string name="wiz_intro">Abre en el PC el probador de mandos de Windows (escribe joy.cpl) o la pantalla de controles de tu juego. Voy a mandar un botón HID tras otro y tú me dices cuál se activó. Con tus respuestas aprendo qué botón hay que mandar para que el juego vea A, B, X, Y… Puedes terminar cuando quieras.</string>
+    <string name="wiz_start">Empezar</string>
+    <string name="wiz_title">Botón HID %1$d de %2$d enviado: ¿qué se activó?</string>
+    <string name="wiz_nothing">Nada / otro</string>
+    <string name="wiz_repeat">Repetir</string>
+    <string name="wiz_finish">Terminar</string>
+    <string name="wiz_not_connected">Conecta primero el mando con tu PC.</string>
+    <string name="wiz_learned">Aprendidos %1$d botones. Perfil «Calibrado» activado.</string>
+    <string name="wiz_none">No se aprendió ningún botón.</string>
+
+    <!-- Disposiciones -->
+    <string name="lay_title">Disposición del mando</string>
+    <string name="lay_classic">Clásica (de fábrica)</string>
+    <string name="lay_ergo">Pulgares (ergonómica)</string>
+    <string name="lay_mirror">Zurdo (espejo de la actual)</string>
+    <string name="lay_slot">Ranura %1$d: %2$s</string>
+    <string name="lay_slot_saved">guardada</string>
+    <string name="lay_slot_empty">vacía</string>
+    <string name="lay_slot_title">Ranura %1$d</string>
+    <string name="lay_save">Guardar aquí</string>
+    <string name="lay_load">Cargar</string>
+    <string name="lay_saved">Disposición guardada.</string>
+
+    <!-- Modo Consola -->
+    <string name="console_lobby_late">El Lobby tarda en aparecer en la TV. Si la pantalla sigue negra, copia el diagnóstico en Preparar Shizuku.</string>
+
+    <!-- Accesos rápidos -->
+    <string name="home_quick_pad">Mando</string>
+    <string name="home_quick_custom">Personalizar</string>
+    <string name="home_quick_settings">Ajustes</string>
+</resources>

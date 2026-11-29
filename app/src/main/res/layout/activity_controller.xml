@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mando del Modo HID. Todas las piezas son hijas directas de este FrameLayout y ControllerActivity las coloca en la
+     posición guardada (o la de por defecto), así se pueden arrastrar a CUALQUIER punto de la pantalla (botón de engranaje).
+     El padding lo pone ControllerActivity según los insets del sistema. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:clipChildren="false" android:clipToPadding="false">
+
+    <!-- ============ PIEZAS MOVIBLES ============ -->
+    <TextView android:id="@+id/btnL2" style="@style/PadRect" android:tag="pad_rect" android:layout_width="68dp" android:layout_height="40dp" android:text="L2" />
+    <TextView android:id="@+id/btnL1" style="@style/PadRect" android:tag="pad_rect" android:layout_width="68dp" android:layout_height="40dp" android:text="L1" />
+    <TextView android:id="@+id/btnR1" style="@style/PadRect" android:tag="pad_rect" android:layout_width="68dp" android:layout_height="40dp" android:text="R1" />
+    <TextView android:id="@+id/btnR2" style="@style/PadRect" android:tag="pad_rect" android:layout_width="68dp" android:layout_height="40dp" android:text="R2" />
+    <com.example.gamepadhid.ui.JoystickView android:id="@+id/joyLeft" android:layout_width="120dp" android:layout_height="120dp" />
+    <com.example.gamepadhid.ui.JoystickView android:id="@+id/joyRight" android:layout_width="110dp" android:layout_height="110dp" />
+    <TextView android:id="@+id/dpUp" style="@style/PadRect" android:tag="pad_rect" android:layout_width="44dp" android:layout_height="44dp" android:text="▲" />
+    <TextView android:id="@+id/dpLeft" style="@style/PadRect" android:tag="pad_rect" android:layout_width="44dp" android:layout_height="44dp" android:text="◀" />
+    <TextView android:id="@+id/dpRight" style="@style/PadRect" android:tag="pad_rect" android:layout_width="44dp" android:layout_height="44dp" android:text="▶" />
+    <TextView android:id="@+id/dpDown" style="@style/PadRect" android:tag="pad_rect" android:layout_width="44dp" android:layout_height="44dp" android:text="▼" />
+    <TextView android:id="@+id/btnY" style="@style/PadRound" android:tag="pad_round" android:layout_width="46dp" android:layout_height="46dp" android:text="Y" />
+    <TextView android:id="@+id/btnX" style="@style/PadRound" android:tag="pad_round" android:layout_width="46dp" android:layout_height="46dp" android:text="X" />
+    <TextView android:id="@+id/btnB" style="@style/PadRound" android:tag="pad_round" android:layout_width="46dp" android:layout_height="46dp" android:text="B" />
+    <TextView android:id="@+id/btnA" style="@style/PadRound" android:tag="pad_round" android:layout_width="46dp" android:layout_height="46dp" android:text="A" />
+    <TextView android:id="@+id/btnSelect" style="@style/PadSmall" android:tag="pad_rect" android:layout_width="64dp" android:layout_height="34dp" android:text="SEL" />
+    <TextView android:id="@+id/btnMode" style="@style/PadSmall" android:tag="pad_rect" android:layout_width="44dp" android:layout_height="34dp" android:text="◉" />
+    <TextView android:id="@+id/btnStart" style="@style/PadSmall" android:tag="pad_rect" android:layout_width="64dp" android:layout_height="34dp" android:text="START" />
+    <TextView android:id="@+id/btnL3" style="@style/PadSmall" android:tag="pad_rect" android:layout_width="48dp" android:layout_height="34dp" android:text="L3" />
+    <TextView android:id="@+id/btnR3" style="@style/PadSmall" android:tag="pad_rect" android:layout_width="48dp" android:layout_height="34dp" android:text="R3" />
+
+    <!-- ============ CENTRO: estado y acciones (fijo) ============ -->
+    <LinearLayout
+        android:id="@+id/centerColumn"
+        android:layout_width="190dp" android:layout_height="wrap_content"
+        android:layout_gravity="top|center_horizontal" android:orientation="vertical">
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:orientation="horizontal">
+            <View
+                android:id="@+id/dotCtl"
+                android:layout_width="8dp" android:layout_height="8dp"
+                android:background="@drawable/bg_dot" />
+            <TextView
+                android:id="@+id/tvHid"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_marginStart="8dp" android:layout_weight="1"
+                android:textAppearance="@style/TextAppearance.Pad.Status" />
+            <ImageView
+                android:id="@+id/btnEdit"
+                android:layout_width="36dp" android:layout_height="36dp"
+                android:background="@drawable/bg_pad_round" android:contentDescription="@string/hid_edit_button"
+                android:padding="9dp" android:src="@drawable/ic_gear" />
+        </LinearLayout>
+        <TextView
+            android:id="@+id/tvTv"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textAppearance="@style/TextAppearance.Pad.Caption" />
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:orientation="horizontal">
+            <TextView android:id="@+id/btnPair" style="@style/PadSmall" android:tag="pad_rect"
+                android:layout_width="0dp" android:layout_height="36dp" android:layout_marginEnd="4dp"
+                android:layout_weight="1" android:text="@string/btn_pair" />
+            <TextView android:id="@+id/btnDisconnect" style="@style/PadSmall" android:tag="pad_rect"
+                android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1"
+                android:text="@string/btn_disconnect" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp" android:orientation="horizontal">
+            <TextView android:id="@+id/btnProfile" style="@style/PadSmall" android:tag="pad_rect"
+                android:layout_width="0dp" android:layout_height="36dp" android:layout_marginEnd="4dp"
+                android:layout_weight="1" android:text="@string/hid_btn_profile" />
+            <TextView android:id="@+id/btnLayouts" style="@style/PadSmall" android:tag="pad_rect"
+                android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1"
+                android:text="@string/hid_btn_layouts" />
+        </LinearLayout>
+        <TextView android:id="@+id/btnHome" style="@style/PadSmall" android:tag="pad_rect"
+            android:layout_width="match_parent" android:layout_height="36dp"
+            android:layout_marginTop="6dp" android:text="@string/btn_home" />
+    </LinearLayout>
+
+    <!-- ============ MODO DE PRUEBA: qué señal HID se envía ============ -->
+    <LinearLayout
+        android:id="@+id/testBox"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="top|center_horizontal" android:layout_marginTop="200dp"
+        android:background="@drawable/bg_card" android:elevation="6dp"
+        android:gravity="center_horizontal" android:minWidth="230dp"
+        android:orientation="vertical" android:padding="10dp" android:visibility="gone">
+        <TextView
+            android:id="@+id/tvTest"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:gravity="center" android:text="@string/hid_test_idle"
+            android:textAppearance="@style/TextAppearance.Pad.Status" />
+        <TextView
+            android:id="@+id/btnTestExit" style="@style/PadSmall" android:tag="pad_rect"
+            android:layout_width="wrap_content" android:layout_height="34dp"
+            android:layout_marginTop="6dp" android:paddingHorizontal="18dp"
+            android:text="@string/hid_test_exit" />
+    </LinearLayout>
+
+    <!-- ============ EDITOR ============ -->
+    <ScrollView
+        android:id="@+id/editPanel"
+        android:layout_width="250dp" android:layout_height="wrap_content"
+        android:layout_gravity="top|center_horizontal"
+        android:background="@drawable/bg_card" android:elevation="8dp"
+        android:padding="12dp" android:visibility="gone">
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <TextView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/hid_edit_title" android:tag="gc_title"
+                android:textAppearance="@style/TextAppearance.GC.Title" />
+            <TextView
+                android:id="@+id/tvEditSel"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textAppearance="@style/TextAppearance.Pad.Status" />
+            <TextView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:text="@string/hid_edit_signal"
+                android:textAppearance="@style/TextAppearance.Pad.Caption" />
+            <Spinner
+                android:id="@+id/spSignal"
+                android:layout_width="match_parent" android:layout_height="44dp" />
+            <TextView
+                android:id="@+id/tvEditSize"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:textAppearance="@style/TextAppearance.Pad.Caption" />
+            <SeekBar
+                android:id="@+id/sbSize"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:max="150" />
+            <TextView
+                android:id="@+id/tvEditAlpha"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:textAppearance="@style/TextAppearance.Pad.Caption" />
+            <SeekBar
+                android:id="@+id/sbAlpha"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:max="80" />
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:orientation="horizontal">
+                <TextView android:id="@+id/btnEditTest" style="@style/PadSmall" android:tag="pad_rect" android:layout_width="0dp" android:layout_height="36dp" android:layout_marginEnd="4dp" android:layout_weight="1" android:text="@string/hid_edit_test" />
+                <TextView android:id="@+id/btnEditReset" style="@style/PadSmall" android:tag="pad_rect" android:layout_width="0dp" android:layout_height="36dp" android:layout_marginEnd="4dp" android:layout_weight="1" android:text="@string/hid_edit_reset" />
+                <TextView android:id="@+id/btnEditDone" style="@style/PadSmall" android:tag="pad_rect" android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1" android:text="@string/hid_edit_done" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

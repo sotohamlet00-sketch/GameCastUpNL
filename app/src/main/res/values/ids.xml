@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Guarda la animación de latido de los puntos de estado -->
+    <item name="tag_pulse" type="id" />
+    <!-- Escala "de reposo" de una pieza del mando: la pulsación vuelve a ella, no a 1 -->
+    <item name="fx_base_scale" type="id" />
+</resources>

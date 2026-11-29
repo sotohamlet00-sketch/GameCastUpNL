@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Editor de la disposición del mando -->
+    <string name="pad_tpl_app">Modo App</string>
+    <string name="pad_editor_title">Disposición del mando</string>
+    <string name="pad_editor_hint">Arrastra las piezas. Para mover ABXY o la cruceta de una vez, elige su grupo abajo y arrastra cualquiera de sus botones.</string>
+    <string name="pad_editor_none">Toca una pieza del mando</string>
+    <string name="pad_editor_scale">Tamaño: %1$d %%</string>
+    <string name="pad_editor_disable">Desactivar</string>
+    <string name="pad_editor_enable">Activar</string>
+    <string name="pad_editor_reset_unit">Restablecer pieza</string>
+    <string name="pad_editor_reset_all">Restablecer toda esta plantilla</string>
+    <string name="pad_editor_window">Tamaño general del mando flotante: %1$d %%</string>
+    <string name="pad_unit_face">Grupo ABXY</string>
+    <string name="pad_unit_dpad">Grupo cruceta</string>
+    <string name="pad_unit_stick_l">Stick izquierdo</string>
+    <string name="pad_unit_stick_r">Stick derecho</string>
+    <string name="pad_unit_mouse">Mousepad / pantalla táctil</string>
+    <string name="pad_unit_back">Botón Atrás</string>
+    <string name="pad_unit_swipe_up">Deslizar arriba</string>
+    <string name="pad_unit_swipe_down">Deslizar abajo</string>
+    <string name="pad_unit_track">Trackpad</string>
+
+    <!-- Ajustes: disposición y vibración -->
+    <string name="settings_btn_pad_editor">Editar la disposición del mando</string>
+    <string name="vib_settings_title">Vibración</string>
+    <string name="vib_settings_note">En el Modo Consola el juego se ejecuta en este mismo teléfono, así que su vibración ya sale del motor del teléfono, que es el mando: no hace falta reenviar nada. Aquí eliges la fuerza al pulsar los botones y si los juegos pueden hacer vibrar (por juego, en el mapeador). Con el mando HID, los PC y TVs no envían vibración a un mando genérico, así que no se puede.</string>
+    <string name="vib_switch_buttons">Vibrar al pulsar los botones</string>
+    <string name="vib_level_label">Fuerza: %1$s</string>
+    <string name="vib_level_off">apagada</string>
+    <string name="vib_level_light">suave</string>
+    <string name="vib_level_medium">media</string>
+    <string name="vib_level_strong">fuerte</string>
+    <string name="vib_switch_games">Dejar que los juegos hagan vibrar el teléfono</string>
+    <string name="vib_btn_test">Probar vibración</string>
+    <string name="mapper_vib_on">Vibración del juego: sí</string>
+    <string name="mapper_vib_off">Vibración del juego: no</string>
+</resources>

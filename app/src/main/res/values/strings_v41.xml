@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Editor del mando HID -->
+    <string name="hid_edit_button">Editar el mando</string>
+    <string name="hid_edit_title">Editar el mando</string>
+    <string name="hid_edit_none">Toca un botón y arrástralo</string>
+    <string name="hid_edit_signal">Señal HID que envía este botón</string>
+    <string name="hid_edit_stick_note">Los sticks mandan un eje analógico: se pueden mover, no reasignar.</string>
+    <string name="hid_edit_size">Tamaño de los botones: %1$d %%</string>
+    <string name="hid_edit_alpha">Opacidad: %1$d %%</string>
+    <string name="hid_edit_test">Probar</string>
+    <string name="hid_edit_reset">Restablecer</string>
+    <string name="hid_edit_done">Listo</string>
+    <string name="hid_edit_reset_title">¿Restablecer el mando?</string>
+    <string name="hid_edit_reset_msg">Vuelven las posiciones, el tamaño, la opacidad y las señales de fábrica.</string>
+    <string name="hid_unit_mode">Botón central (Guide)</string>
+    <string name="hid_unit_stick_click">Clic del stick (%1$s)</string>
+
+    <!-- Modo de prueba -->
+    <string name="hid_test_idle">Modo de prueba: toca un botón</string>
+    <string name="hid_test_exit">Salir de la prueba</string>
+    <string name="hid_test_sending">Enviando: %1$s</string>
+    <string name="hid_test_released">Soltado: %1$s</string>
+    <string name="hid_test_detail">%1$s → %2$s\nReporte: %3$s</string>
+    <string name="hid_test_stick">Enviando: stick %1$s (X %2$.2f, Y %3$.2f)</string>
+    <string name="hid_test_report">Reporte: %1$s</string>
+    <string name="hid_test_offline">Sin ningún equipo conectado: solo se muestra, no llega a nadie.</string>
+
+    <!-- Señales HID -->
+    <string name="sig_none">Ninguna (no envía nada)</string>
+    <string name="sig_a">A</string>
+    <string name="sig_b">B</string>
+    <string name="sig_x">X</string>
+    <string name="sig_y">Y</string>
+    <string name="sig_lb">LB (L1)</string>
+    <string name="sig_rb">RB (R1)</string>
+    <string name="sig_lt">LT (gatillo izquierdo)</string>
+    <string name="sig_rt">RT (gatillo derecho)</string>
+    <string name="sig_back">Back / Select / View</string>
+    <string name="sig_start">Start / Menú</string>
+    <string name="sig_guide">Guide / botón Xbox</string>
+    <string name="sig_ls">Clic del stick izquierdo (L3)</string>
+    <string name="sig_rs">Clic del stick derecho (R3)</string>
+    <string name="sig_dup">Cruceta arriba</string>
+    <string name="sig_dright">Cruceta derecha</string>
+    <string name="sig_ddown">Cruceta abajo</string>
+    <string name="sig_dleft">Cruceta izquierda</string>
+    <string name="sig_raw">Botón HID %1$d (crudo)</string>
+    <string name="sig_left">izquierdo</string>
+    <string name="sig_right">derecho</string>
+    <string name="sig_desc_none">no envía nada</string>
+    <string name="sig_desc_button">botón HID %1$d (bit %2$d)</string>
+    <string name="sig_desc_trigger">gatillo analógico %1$s + botón HID %2$d (bit %3$d)</string>
+    <string name="sig_desc_dpad">cruceta (hat): %1$s</string>
+</resources>
